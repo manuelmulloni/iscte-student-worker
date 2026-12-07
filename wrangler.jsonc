@@ -15,11 +15,11 @@
   "observability": { "enabled": true },
 
   "vars": {
-    "NAME": "Your name",              // ← nickname or first name (it's public!)
-    "TAGLINE": "Your tagline here",   // ← one line about you
+    "NAME": "Manu",              // ← nickname or first name (it's public!)
+    "TAGLINE": "Lmnkd",   // ← one line about you
     "EMOJI": "🚀",
-    // ← pick a number 1–83 from SWAPI people (17 doesn't exist),
-    //   e.g. 1 Luke, 4 Darth Vader, 14 Han Solo, 20 Yoda
+     2, // 2 ← pick a number 1–83 from SWAPI people ( doesn't exist),
+    Anakin, //   e.g. 1 Luke, 4 Darth Vader, 14 Han Solo, 20 Yoda
     "CHARACTER_ID": "1",
     "HUB_URL": "https://arena.cf2026iscte.nobledemos.com"   // ← don't change
   }
